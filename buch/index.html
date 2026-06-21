@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Was die Maschine dir nicht nehmen kann.</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#1a1a1a;--gold:#9a7b3f;--cream:#fdfcf9;--rule:#e2d8bf;--muted:#6b6253;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:'Cormorant Garamond','Georgia',serif;
+    line-height:1.6;padding:7vh 20px 12vh;}
+  .wrap{max-width:640px;margin:0 auto;}
+  .vorab{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.04em;
+    color:var(--muted);text-transform:uppercase;text-align:center;margin-bottom:2.4em;}
+  h1{font-size:clamp(30px,7vw,46px);font-weight:600;line-height:1.1;margin:0 0 .25em;text-align:center;}
+  .sub{font-style:italic;font-size:clamp(17px,3.6vw,21px);color:#4a4030;text-align:center;margin:0 auto 1em;max-width:30ch;}
+  .author{text-align:center;font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--gold);margin-bottom:3em;}
+  .card{border:1px solid var(--rule);border-radius:8px;background:#fff;padding:26px 26px 30px;margin:0 0 22px;}
+  .card h2{font-size:24px;font-weight:600;margin:0 0 .3em;}
+  .card p{font-size:18px;color:#3a3328;margin:.2em 0 1.1em;}
+  .btn{display:inline-block;background:var(--gold);color:#fff;text-decoration:none;
+    font-family:system-ui,sans-serif;font-size:15px;font-weight:600;letter-spacing:.02em;
+    padding:13px 26px;border-radius:6px;}
+  .btn:hover{background:#866a34;}
+  .hint{font-family:system-ui,sans-serif;font-size:13px;color:var(--muted);margin-top:1em;}
+  audio{width:100%;margin:.2em 0 1em;}
+  .dl{font-family:system-ui,sans-serif;font-size:14px;color:var(--gold);text-decoration:none;}
+  .dl:hover{text-decoration:underline;}
+  footer{font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);
+    text-align:center;margin-top:3em;line-height:1.5;}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="vorab">Vertrauliche Vorabfassung &middot; bitte nicht weiterverbreiten</p>
+
+    <h1>Was die Maschine dir<br>nicht nehmen kann.</h1>
+    <p class="sub">Wer du bleibst, wenn die KI deine Welt ver&auml;ndert.</p>
+    <p class="author">Dirk Brusch</p>
+
+    <div class="card">
+      <h2>Lesen &amp; als PDF speichern</h2>
+      <p>Das ganze Buch im Browser &ouml;ffnen &mdash; lesen oder als PDF sichern.</p>
+      <a class="btn" href="lesefassung.html" target="_blank" rel="noopener">Buch &ouml;ffnen</a>
+      <p class="hint">Tipp: Im ge&ouml;ffneten Buch <b>Strg&nbsp;+&nbsp;P</b> &rarr; Ziel &bdquo;Als PDF speichern&ldquo;. Das A5-Buchlayout ist bereits hinterlegt.</p>
+    </div>
+
+    <div class="card">
+      <h2>H&ouml;rbuch</h2>
+      <p>Die komplette Lesung anh&ouml;ren (ca. 2:19&nbsp;h).</p>
+      <audio controls preload="none" src="hoerbuch.mp3"></audio>
+      <a class="dl" href="hoerbuch.mp3" download>&darr; H&ouml;rbuch herunterladen (MP3, ca. 48&nbsp;MB)</a>
+    </div>
+
+    <footer>
+      Vorabfassung zum Lesen und R&uuml;ckmelden. Nicht f&uuml;r Suchmaschinen freigegeben.<br>
+      &copy; Dirk Brusch
+    </footer>
+  </div>
+</body>
+</html>
